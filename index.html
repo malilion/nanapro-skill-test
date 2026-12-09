@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KIRIYA - Kyoto Timber &amp; Matcha Pavilion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="stage-loader" aria-hidden="true">
+    <span class="loader-mark">KIRIYA</span>
+  </div>
+
+  <header id="top-header" inert>
+    <button
+      type="button"
+      id="brand-home-btn"
+      class="brand-mark"
+      data-qa-label="nav: KIRIYA"
+    >KIRIYA</button>
+    <div class="header-actions">
+      <button
+        type="button"
+        id="open-menu-btn"
+        class="nav-btn"
+        data-qa-label="nav: Cultivar Menu"
+      >Cultivar Menu</button>
+      <button
+        type="button"
+        id="open-reserve-btn"
+        class="nav-btn nav-btn-accent"
+        data-qa-label="nav: Reserve"
+      >Reserve</button>
+    </div>
+  </header>
+
+  <main id="stage" aria-label="KIRIYA scroll story">
+    <div id="canvas-169">
+      <!-- Scene 1: Opening Cover & Mountain Approach -->
+      <section id="scene-1" class="scene" data-scene="1" aria-label="Mountain Approach">
+        <img
+          class="layer-img z-scene"
+          src="./assets/layers/s1-scene-3840.webp"
+          alt="Charred cedar tea pavilion along a mossy basalt path in the Kurama mist"
+          fetchpriority="high"
+        />
+        <h1 class="cover-title" data-qa-label="cover-title">KIRIYA</h1>
+        <img
+          class="layer-img z-mid"
+          src="./assets/layers/s1-mid-3840.webp"
+          alt="Weathered basalt stone lantern rising from mossy mountain rocks"
+          fetchpriority="high"
+        />
+        <img
+          class="layer-img z-near"
+          src="./assets/layers/s1-near-3840.webp"
+          alt="Close-up dark Japanese cedar boughs framing the right canopy"
+          fetchpriority="high"
+        />
+      </section>
+
+      <!-- Scene 2: The Stone Mill Room -->
+      <section id="scene-2" class="scene" data-scene="2" aria-label="The Stone Mill Room">
+        <img
+          class="layer-img z-scene"
+          src="./assets/layers/s2-scene-3840.webp"
+          alt="Carved granite tencha mill resting beside vibrant green matcha powder"
+        />
+        <img
+          class="layer-img z-mid"
+          src="./assets/layers/s2-mid-3840.webp"
+          alt="Low weathered hinoki table holding a dark stoneware tea caddy and bamboo scoop"
+        />
+        <img
+          class="layer-img z-near"
+          src="./assets/layers/s2-near-3840.webp"
+          alt="Charred cedar ceiling timber beam and iron hearth hook"
+        />
+      </section>
+
+      <!-- Scene 3: The Veranda & Spring Water Basin -->
+      <section id="scene-3" class="scene" data-scene="3" aria-label="Veranda and Spring Basin">
+        <img
+          class="layer-img z-scene"
+          src="./assets/layers/s3-scene-3840.webp"
+          alt="Inner courtyard rain garden viewed from the timber veranda"
+        />
+        <img
+          class="layer-img z-mid"
+          src="./assets/layers/s3-mid-3840.webp"
+          alt="Carved wet basalt water basin fed by a bamboo spout"
+        />
+        <img
+          class="layer-img z-near"
+          src="./assets/layers/s3-near-3840.webp"
+          alt="Cedar veranda eaves, copper rain chain, and rain-wet cedar branches"
+        />
+      </section>
+
+      <!-- Scene 4: Seasonal Confections & Hinoki Counter -->
+      <section id="scene-4" class="scene" data-scene="4" aria-label="Hinoki Counter and Confections">
+        <img
+          class="layer-img z-scene"
+          src="./assets/layers/s4-scene-3840.webp"
+          alt="Warm hinoki counter with ceramic tea vessels in morning light"
+        />
+        <img
+          class="layer-img z-mid"
+          src="./assets/layers/s4-mid-3840.webp"
+          alt="Warm hinoki side table holding stoneware tea caddy and bamboo scoop"
+        />
+        <img
+          class="layer-img z-near"
+          src="./assets/layers/s4-near-3840.webp"
+          alt="Cedar reveal and dark bronze pendant lamp over the right edge"
+        />
+      </section>
+
+      <!-- Scene 5: Evening Lantern Finale -->
+      <section id="scene-5" class="scene" data-scene="5" aria-label="Evening Pavilion">
+        <img
+          class="layer-img z-scene"
+          src="./assets/layers/s5-scene-3840.webp"
+          alt="Dusk view of the glowing timber tea pavilion reflected in a dark water court"
+        />
+        <img
+          class="layer-img z-mid"
+          src="./assets/layers/s5-mid-3840.webp"
+          alt="Warm glowing basalt garden lantern beside wet stones at twilight"
+        />
+        <img
+          class="layer-img z-near"
+          src="./assets/layers/s5-near-3840.webp"
+          alt="Twilight cedar branches framing the outer left edge"
+        />
+      </section>
+
+      <!-- Physical Transition Wipes -->
+      <img
+        id="wipe-t1"
+        class="wipe-img"
+        src="./assets/layers/t1-wipe-3840.webp"
+        alt=""
+        aria-hidden="true"
+      />
+      <img
+        id="wipe-t2"
+        class="wipe-img"
+        src="./assets/layers/t2-wipe-3840.webp"
+        alt=""
+        aria-hidden="true"
+      />
+      <img
+        id="wipe-t3"
+        class="wipe-img"
+        src="./assets/layers/t1-wipe-3840.webp"
+        alt=""
+        aria-hidden="true"
+      />
+      <img
+        id="wipe-t4"
+        class="wipe-img"
+        src="./assets/layers/t2-wipe-3840.webp"
+        alt=""
+        aria-hidden="true"
+      />
+    </div>
+  </main>
+
+  <div id="beats-overlay">
+    <article id="beat-1" class="beat-card beat-left" data-beat="1">
+      <h2>Mountain-grown Uji leaves rested in cedar darkness.</h2>
+      <p>
+        Above the Kurama valley mist, we age single-cultivar tencha in earthenware
+        jars before milling each bowl to order over spring water.
+      </p>
+    </article>
+
+    <article id="beat-2" class="beat-card beat-right" data-beat="2">
+      <h2>Stone-ground tencha milled fresh every morning.</h2>
+      <p>
+        We turn hand-carved granite wheels at twenty revolutions per minute,
+        preserving bright chlorophyll and sweet umami without scorching the leaf.
+      </p>
+    </article>
+
+    <article id="beat-3" class="beat-card beat-left" data-beat="3">
+      <h2>Spring water drawn sixty meters below Kibune.</h2>
+      <p>
+        Soft mountain groundwater filtered through ancient basalt arrives at
+        sixty-eight degrees Celsius, coaxing round amino acids from first-harvest
+        leaves.
+      </p>
+    </article>
+
+    <article id="beat-4" class="beat-card beat-right" data-beat="4">
+      <h2>Seasonal confections shaped by hand before dawn.</h2>
+      <p>
+        Roasted Tamba chestnut paste, smoked persimmon, and wild mugwort mochi
+        are paired to each cultivar from single-field growers in Wazuka.
+      </p>
+    </article>
+
+    <article id="beat-5" class="beat-card beat-finale" data-beat="5">
+      <h2>Reserve your seat at the cedar counter.</h2>
+      <p>
+        Eight seats per session, hosted daily from nine in the morning until dusk
+        along the Kurama mountain trail.
+      </p>
+      <address>
+        48 Kurama-Honmachi, Sakyo Ward, Kyoto - Ten minutes north of Demachiyanagi
+        Station
+      </address>
+      <div class="beat-actions">
+        <button
+          type="button"
+          id="finale-reserve-btn"
+          class="action-btn action-btn-primary"
+          data-qa-label="cta: Book a Tasting Session"
+        >Book a Tasting Session</button>
+        <button
+          type="button"
+          id="finale-menu-btn"
+          class="action-btn"
+          data-qa-label="cta: Explore Cultivar Menu"
+        >Explore Cultivar Menu</button>
+      </div>
+    </article>
+  </div>
+
+  <div id="scroll-track" aria-hidden="true"></div>
+
+  <dialog id="menu-dialog" class="pavilion-dialog" aria-labelledby="menu-dialog-title">
+    <div class="dialog-header">
+      <h2 id="menu-dialog-title">Cultivar &amp; Wagashi Flight</h2>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Close cultivar menu">Close</button>
+    </div>
+    <div class="dialog-body">
+      <div class="menu-item">
+        <h3>Samidori First Flush - Uji Shirakawa</h3>
+        <p>Stone-milled at 20 rpm for 40 grams per hour. Paired with steamed Tamba chestnut kinton.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Gokou Reserve - Wazuka High Terrace</h3>
+        <p>Shaded twenty-eight days under woven reed mats. Paired with smoked persimmon yubeshi.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Asahi Koicha - Ogura Riverbank</h3>
+        <p>Dense hand-kneaded thick tea served at sixty-five degrees Celsius with wild mugwort mochi.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="reserve-dialog" class="pavilion-dialog" aria-labelledby="reserve-dialog-title">
+    <div class="dialog-header">
+      <h2 id="reserve-dialog-title">Reserve Counter Seats</h2>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Close reservation form">Close</button>
+    </div>
+    <form id="reserve-form" class="dialog-body">
+      <label class="field">
+        <span>Preferred Date</span>
+        <input type="date" name="date" required value="2026-12-14" />
+      </label>
+      <label class="field">
+        <span>Session Time</span>
+        <select name="session">
+          <option value="09:30">Morning Mist - 09:30</option>
+          <option value="13:00">Midday Mill - 13:00</option>
+          <option value="16:30">Dusk Lantern - 16:30</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Guests (Max 4 per booking)</span>
+        <select name="guests">
+          <option value="1">1 Guest</option>
+          <option value="2" selected>2 Guests</option>
+          <option value="3">3 Guests</option>
+          <option value="4">4 Guests</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Name</span>
+        <input type="text" name="guestName" placeholder="Kenji Sato" required />
+      </label>
+      <div class="dialog-footer">
+        <button type="submit" class="action-btn action-btn-primary">Confirm Counter Request</button>
+      </div>
+      <p id="reserve-status" class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
