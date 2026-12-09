@@ -1,6 +1,8 @@
 # KIRIYA：京都木造抹茶茶屋 · 2.5D 視差捲動網站
 
-![KIRIYA 封面](docs/images/01-cover.webp)
+![KIRIYA 捲動展示](docs/images/demo.gif)
+
+*從封面捲到最後一個場景（錄自線上網站，播放速度約 1.8 倍）*
 
 這個 repo 有兩樣東西：
 
