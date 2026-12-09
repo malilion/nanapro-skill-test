@@ -1,0 +1,53 @@
+name: GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Assemble static site
+        run: |
+          mkdir -p _site
+          cp index.html app.js styles.css _site/
+          cp -r assets _site/
+          touch _site/.nojekyll
+      - name: Verify assets and relative paths
+        run: |
+          test -f _site/index.html && test -f _site/app.js && test -f _site/styles.css
+          missing=0
+          for ref in $(grep -oE '(src|href)="\./[^"]+"' _site/index.html | sed -E 's/^(src|href)="\.\///; s/"$//' | sort -u); do
+            if [ ! -f "_site/$ref" ]; then echo "missing: $ref"; missing=1; fi
+          done
+          if grep -qE '(src|href)="/[^/]' _site/index.html; then echo "root-absolute path found"; missing=1; fi
+          exit $missing
+      - uses: actions/configure-pages@v6
+        if: github.event_name != 'pull_request'
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
