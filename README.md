@@ -32,8 +32,6 @@ python3 -m http.server 8000
 
 然後打開 http://localhost:8000/ 。請不要直接用 `file://` 打開 `index.html`，ES module 會無法載入。
 
-推送到 `main` 後，GitHub Actions 會自動部署到 GitHub Pages（`.github/workflows/pages.yml`）。
-
 ## nano-banana-parallax Skill
 
 完整說明請看 [`SKILL.md`](.agents/skills/nano-banana-parallax/SKILL.md)。使用 scripts：
@@ -54,4 +52,4 @@ node layer_pipeline.mjs --help
 ## 授權
 
 - `nano-banana-parallax` Skill：Apache-2.0。
-- 網站本身：未指定授權。
+- 網站本身：[MIT](LICENSE)。
